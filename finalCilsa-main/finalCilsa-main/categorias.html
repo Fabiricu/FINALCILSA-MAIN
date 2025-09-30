@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--BOOTSTRAP-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" xintegrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!--JAVASCRIPT-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" xintegrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <!--CSS-->
+    <link rel="stylesheet" href="./src/assets/styles/categorias.css">
+    <!--LIBRERÍA DE ÍCONOS-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" xintegrity="sha512-..." crossorigin="anonymous">
+    <title>Tienda Oli</title>
+</head>
+<body>
+    <!--HEADER-NAV-->
+    <header>
+        <nav class="navbar navbar-expand-lg bg-light">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <img class="rounded-circle ml-lg-1" src="./src/assets/img/logoOli.jpg" alt="logo" style="width: 40px;">
+                <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="./index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#ubicación">Ubicación</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Categorías
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Abrigos</a></li>
+                                <li><a class="dropdown-item" href="#">Remeras</a></li>
+                                <li><a class="dropdown-item" href="#">Jeans</a></li>
+                                <li><a class="dropdown-item" href="#">Vestidos</a></li>
+                                <li><a class="dropdown-item" href="#">Calzados</a></li>
+                                <li><a class="dropdown-item" href="#">Accesorios</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="#">Novedades</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="login">
+                        <button class="btn btn-outline-success" type="submit">Login</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!--MAIN-->
+    <main class="container-fluid">
+        <!--3 productos por categoría-->
+        <section class="categorias mt-5 pt-4" id="productos">
+            <div class="container-fluid m-2">
+                <div class="row align-items-center pb-3">
+                    <h2 class="text-center title-categori">Nuestro catálogo</h2>
+                    <p class="fs-5 text-center">Productos exclusivos, comodos y para cada ocasión.</p>
+                </div>
+                <div class="row align-items-center justify-content-around">
+                    
+                    <!-- Tarjeta 1: Mujeres -->
+                    <div class="card text-center mb-3" style="width: 15rem;">
+                        <div class="card-body">
+                            <h5 class="card-title">Mujeres</h5>
+                            <img src="./src/assets/img/hero/moda1.jpg" class="card-img-top" alt="Moda de Mujeres">
+                            <!-- Botón que abre el modal 1 -->
+                            <button type="button" class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#modal-mujer">Ver más</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Tarjeta 2: Abrigos -->
+                    <div class="card text-center mb-2" style="width: 15rem;">
+                        <div class="card-body">
+                            <h5 class="card-title">Abrigos</h5>
+                            <img src="./src/assets/img/hero/ultimo.jpg" class="card-img-top" alt="Abrigos">
+                            <!-- Botón que abre el modal 2 -->
+                            <button type="button" class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#modal-abrigos">Ver más</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Tarjeta 3: Hombres -->
+                    <div class="card text-center mb-2" style="width: 15rem;">
+                        <div class="card-body">
+                            <h5 class="card-title">Hombres</h5>
+                            <img src="./src/assets/img/hero/moda2.jpg" class="card-img-top" alt="Moda de Hombres">
+                            <!-- Botón que abre el modal 3 -->
+                            <button type="button" class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#modal-hombres">Ver más</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Modales de Bootstrap -->
+    
+    <!-- Modal 1: Mujeres -->
+    <div class="modal fade" id="modal-mujer" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="modal-mujer-label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="modal-mujer-label">Vestido Floral Verano</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p><i class="fa-solid fa-tag me-2"></i> **Descripción:** Vestido ligero con estampado floral. Perfecto para el verano. Disponible en tallas S, M, L.</p>
+                    <p class="fw-bold"><i class="fa-solid fa-dollar-sign me-2"></i> Precio: $12500</p>
+                    <img src="./src/assets/img/hero/moda1.jpg" class="img-fluid rounded" alt="Vestido Floral">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <!-- Botón Comprar con clase para JS -->
+                    <button type="button" class="btn btn-primary btn-comprar" data-product-name="Vestido Floral Verano">
+                        <i class="fa-solid fa-cart-shopping"></i> Comprar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2: Abrigos -->
+    <div class="modal fade" id="modal-abrigos" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="modal-abrigos-label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="modal-abrigos-label">Chaqueta Acolchada de Invierno</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p><i class="fa-solid fa-tag me-2"></i> **Descripción:** Chaqueta acolchada y térmica. Ideal para bajas temperaturas. Colores disponibles: Negro, Gris y Azul.</p>
+                    <p class="fw-bold"><i class="fa-solid fa-dollar-sign me-2"></i> Precio: $24999</p>
+                    <img src="./src/assets/img/hero/ultimo.jpg" class="img-fluid rounded" alt="Chaqueta Acolchada">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <!-- Botón Comprar con clase para JS -->
+                    <button type="button" class="btn btn-primary btn-comprar" data-product-name="Chaqueta Acolchada Invierno">
+                        <i class="fa-solid fa-cart-shopping"></i> Comprar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3: Hombres -->
+    <div class="modal fade" id="modal-hombres" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="modal-hombres-label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="modal-hombres-label">Camisa Casual Slim Fit</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p><i class="fa-solid fa-tag me-2"></i> **Descripción:** Camisa de algodón en corte ajustado. Perfecta para un look casual elegante. Tallas M, L, XL.</p>
+                    <p class="fw-bold"><i class="fa-solid fa-dollar-sign me-2"></i> Precio: $15800</p>
+                    <img src="./src/assets/img/hero/moda2.jpg" class="img-fluid rounded" alt="Camisa Casual">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <!-- Botón Comprar con clase para JS -->
+                    <button type="button" class="btn btn-primary btn-comprar" data-product-name="Camisa Casual Slim Fit">
+                        <i class="fa-solid fa-cart-shopping"></i> Comprar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contenedor para el Toast (Notificación de Carrito) -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="liveToast" class="toast align-items-center text-bg-success border-0" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body" id="toast-message">
+                    Producto agregado al carrito.
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+    <!--FOOTER-->
+    <footer class="container-fluid mt-5 pt-4">
+        <div class="container text-start">
+            <div class="row align-items-start">
+                <div class="col uno list-group">
+                    <p class="title-footer">#Tienda Oli</p>
+                    <p>Home</p>
+                    <p>Nosotros</p>
+                    <p>Productos</p>
+                </div>
+                <div class="col tres list-group">
+                    <p class="title-footer">Local</p>
+                    <p>Ubicación</p>
+                    <p>Medios de pago</p>
+                    <p>Contacto</p>
+                </div>
+                <div class="col cuatro" id="ubicación">
+                    Calle falsa - Misiones
+                </div>
+                <div class="col cinco">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-tiktok"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                </div>
+            </div>
+        </div>
+        <p class="text-center mt-3">Todos los derechos reservados - Hecho con 💗</p>
+    </footer>
+
+    <!-- Script de JavaScript para la funcionalidad de Comprar -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Seleccionar todos los botones con la clase 'btn-comprar'
+            const buyButtons = document.querySelectorAll('.btn-comprar');
+            const liveToast = document.getElementById('liveToast');
+            const toastMessage = document.getElementById('toast-message');
+
+            buyButtons.forEach(button => {
+                button.addEventListener('click', (event) => {
+                    // 1. Ocultar el modal que está abierto (usando el atributo data-bs-target del botón)
+                    // En este caso, el botón 'Comprar' está dentro del modal, por lo que podemos encontrar el modal padre.
+                    const modalElement = event.target.closest('.modal');
+                    if (modalElement) {
+                        const modalInstance = bootstrap.Modal.getInstance(modalElement);
+                        if (modalInstance) {
+                            modalInstance.hide();
+                        }
+                    }
+
+                    // 2. Obtener el nombre del producto
+                    const productName = button.getAttribute('data-product-name') || 'Un producto';
+
+                    // 3. Mostrar la notificación Toast
+                    toastMessage.textContent = `${productName} se agregó al carrito. ¡Felicitaciones!`;
+                    
+                    const toast = new bootstrap.Toast(liveToast);
+                    toast.show();
+
+                    // Aquí es donde agregarías la lógica real para añadir el producto a tu carrito de compras (por ejemplo, guardarlo en localStorage o en una base de datos)
+                    console.log(`Producto comprado: ${productName}`);
+                });
+            });
+        });
+    </script>
+</body>
+</html>

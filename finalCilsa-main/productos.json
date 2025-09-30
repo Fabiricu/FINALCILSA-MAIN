@@ -1,0 +1,23 @@
+[
+  {
+    "id": "remera-negra",
+    "titulo": "Remera de Algodón Negra",
+    "imagen": "./src/assets/img/remera.jpg",
+    "categoria": "remeras",
+    "precio": 8500
+  },
+  {
+    "id": "jean-azul",
+    "titulo": "Jean Slim Fit Azul",
+    "imagen": "./src/assets/img/jean-azul.jpg",
+    "categoria": "jeans",
+    "precio": 15000
+  },
+  {
+    "id": "abrigo-puffer",
+    "titulo": "Abrigo Puffer Rojo",
+    "imagen": "./src/assets/img/abrigo-rojo.jpg",
+    "categoria": "abrigos",
+    "precio": 22000
+  }
+]
